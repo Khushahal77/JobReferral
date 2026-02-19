@@ -1,0 +1,177 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content text-center">
+            <h1 class="hero-title">Find Jobs Faster with Referrals</h1>
+            <p class="hero-subtitle">Connect with opportunities through trusted employee referrals. Your next career move starts here.</p>
+            <div class="hero-search card shadow-sm">
+                <div class="card-body p-4">
+                    <form class="row g-3" asp-controller="Jobs" asp-action="List" method="get">
+                        <div class="col-md-5">
+                            <div class="input-group input-group-hero">
+                                <span class="input-group-text"><i class="fas fa-briefcase text-muted"></i></span>
+                                <input type="text" class="form-control form-control-hero" name="title" placeholder="Job title or keywords" />
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="input-group input-group-hero">
+                                <span class="input-group-text"><i class="fas fa-map-marker-alt text-muted"></i></span>
+                                <input type="text" class="form-control form-control-hero" name="location" placeholder="City or location" />
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button type="submit" class="btn btn-primary btn-hero-search w-100" id="searchBtn">
+                                <span class="btn-text"><i class="fas fa-search me-2"></i>Search</span>
+                                <span class="btn-loading d-none"><span class="spinner-border spinner-border-sm me-2"></span>Searching...</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-categories py-5">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Featured Job Categories</h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <a href="#" class="category-card card h-100 text-decoration-none">
+                    <div class="card-body text-center">
+                        <div class="category-icon mb-3"><i class="fas fa-code"></i></div>
+                        <h5 class="card-title">Software Engineering</h5>
+                        <p class="card-text text-muted small">1,234 jobs</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="#" class="category-card card h-100 text-decoration-none">
+                    <div class="card-body text-center">
+                        <div class="category-icon mb-3"><i class="fas fa-chart-line"></i></div>
+                        <h5 class="card-title">Product & Design</h5>
+                        <p class="card-text text-muted small">567 jobs</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="#" class="category-card card h-100 text-decoration-none">
+                    <div class="card-body text-center">
+                        <div class="category-icon mb-3"><i class="fas fa-database"></i></div>
+                        <h5 class="card-title">Data & Analytics</h5>
+                        <p class="card-text text-muted small">892 jobs</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="#" class="category-card card h-100 text-decoration-none">
+                    <div class="card-body text-center">
+                        <div class="category-icon mb-3"><i class="fas fa-cogs"></i></div>
+                        <h5 class="card-title">Operations</h5>
+                        <p class="card-text text-muted small">445 jobs</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-companies py-5 bg-light" id="companies">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Top Companies Hiring</h2>
+        <div class="row g-4">
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">TechCorp</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">DataFlow</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">CloudSoft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">InnovateLab</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">ScaleUp</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6">
+                <div class="company-card card h-100">
+                    <div class="card-body text-center d-flex align-items-center justify-content-center">
+                        <span class="company-name">NextGen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-jobs py-5" id="referrals">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+            <h2 class="section-title mb-0">Recently Posted Jobs</h2>
+            <a asp-controller="Jobs" asp-action="List" class="btn btn-outline-primary">View All Jobs</a>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="job-card card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Senior Software Engineer</h5>
+                        <p class="card-subtitle text-muted">TechCorp</p>
+                        <p class="card-text small"><i class="fas fa-map-marker-alt me-1 text-muted"></i>San Francisco, CA</p>
+                        <p class="card-text small"><i class="fas fa-dollar-sign me-1 text-muted"></i>$150k - $200k</p>
+                        <p class="card-desc">Build scalable systems and lead technical initiatives...</p>
+                        <a asp-controller="Jobs" asp-action="Details" asp-route-id="1" class="btn btn-primary btn-sm">Request Referral</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="job-card card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Product Manager</h5>
+                        <p class="card-subtitle text-muted">DataFlow</p>
+                        <p class="card-text small"><i class="fas fa-map-marker-alt me-1 text-muted"></i>Remote</p>
+                        <p class="card-text small"><i class="fas fa-dollar-sign me-1 text-muted"></i>$130k - $170k</p>
+                        <p class="card-desc">Drive product strategy and roadmap for data platform...</p>
+                        <a asp-controller="Jobs" asp-action="Details" asp-route-id="2" class="btn btn-primary btn-sm">Request Referral</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="job-card card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Data Scientist</h5>
+                        <p class="card-subtitle text-muted">CloudSoft</p>
+                        <p class="card-text small"><i class="fas fa-map-marker-alt me-1 text-muted"></i>New York, NY</p>
+                        <p class="card-text small"><i class="fas fa-dollar-sign me-1 text-muted"></i>$140k - $180k</p>
+                        <p class="card-desc">Develop ML models and analytics solutions...</p>
+                        <a asp-controller="Jobs" asp-action="Details" asp-route-id="3" class="btn btn-primary btn-sm">Request Referral</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

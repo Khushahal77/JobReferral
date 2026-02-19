@@ -1,0 +1,170 @@
+@{
+    ViewData["Title"] = "Find Jobs";
+}
+
+<div class="jobs-page">
+    <div class="container py-4">
+        <div class="row">
+            <aside class="col-lg-3 mb-4 mb-lg-0">
+                <div class="filters-card card sticky-top">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-filter me-2"></i>Filters</h5>
+                        <button class="btn btn-sm btn-link d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#filtersCollapse">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="collapse show" id="filtersCollapse">
+                        <div class="card-body">
+                            <div class="filter-group mb-4">
+                                <h6 class="filter-title">Job Type</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="ftFull" />
+                                    <label class="form-check-label" for="ftFull">Full-time</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="ftPart" />
+                                    <label class="form-check-label" for="ftPart">Part-time</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="ftRemote" />
+                                    <label class="form-check-label" for="ftRemote">Remote</label>
+                                </div>
+                            </div>
+                            <div class="filter-group mb-4">
+                                <h6 class="filter-title">Experience Level</h6>
+                                <select class="form-select">
+                                    <option value="">All levels</option>
+                                    <option>Entry Level</option>
+                                    <option>Mid Level</option>
+                                    <option>Senior</option>
+                                    <option>Lead</option>
+                                </select>
+                            </div>
+                            <div class="filter-group mb-4">
+                                <h6 class="filter-title">Salary Range</h6>
+                                <select class="form-select">
+                                    <option value="">Any</option>
+                                    <option>$50k - $75k</option>
+                                    <option>$75k - $100k</option>
+                                    <option>$100k - $150k</option>
+                                    <option>$150k+</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <h6 class="filter-title">Location</h6>
+                                <input type="text" class="form-control" placeholder="City or region" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            <div class="col-lg-9">
+                <div class="jobs-header mb-4">
+                    <h4 class="mb-2">Software Engineering Jobs</h4>
+                    <p class="text-muted mb-0">Showing 24 results</p>
+                </div>
+                <div class="jobs-list">
+                    <div class="job-listing-card card mb-3">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h5 class="card-title">Senior Software Engineer</h5>
+                                    <p class="card-subtitle text-muted mb-2">TechCorp</p>
+                                    <div class="job-meta small text-muted">
+                                        <span><i class="fas fa-map-marker-alt me-1"></i>San Francisco, CA</span>
+                                        <span class="ms-3"><i class="fas fa-dollar-sign me-1"></i>$150k - $200k</span>
+                                    </div>
+                                    <p class="card-desc mt-2">Build scalable systems and lead technical initiatives. Work with modern stack including .NET, React, and cloud technologies.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <a asp-controller="Jobs" asp-action="Details" asp-route-id="1" class="btn btn-primary">Request Referral</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-listing-card card mb-3">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h5 class="card-title">Product Manager</h5>
+                                    <p class="card-subtitle text-muted mb-2">DataFlow</p>
+                                    <div class="job-meta small text-muted">
+                                        <span><i class="fas fa-map-marker-alt me-1"></i>Remote</span>
+                                        <span class="ms-3"><i class="fas fa-dollar-sign me-1"></i>$130k - $170k</span>
+                                    </div>
+                                    <p class="card-desc mt-2">Drive product strategy and roadmap for our data platform. Collaborate with engineering and design teams.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <a asp-controller="Jobs" asp-action="Details" asp-route-id="2" class="btn btn-primary">Request Referral</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-listing-card card mb-3">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h5 class="card-title">Data Scientist</h5>
+                                    <p class="card-subtitle text-muted mb-2">CloudSoft</p>
+                                    <div class="job-meta small text-muted">
+                                        <span><i class="fas fa-map-marker-alt me-1"></i>New York, NY</span>
+                                        <span class="ms-3"><i class="fas fa-dollar-sign me-1"></i>$140k - $180k</span>
+                                    </div>
+                                    <p class="card-desc mt-2">Develop ML models and analytics solutions. Work with large datasets and modern data infrastructure.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <a asp-controller="Jobs" asp-action="Details" asp-route-id="3" class="btn btn-primary">Request Referral</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-listing-card card mb-3">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h5 class="card-title">Frontend Developer</h5>
+                                    <p class="card-subtitle text-muted mb-2">InnovateLab</p>
+                                    <div class="job-meta small text-muted">
+                                        <span><i class="fas fa-map-marker-alt me-1"></i>Seattle, WA</span>
+                                        <span class="ms-3"><i class="fas fa-dollar-sign me-1"></i>$120k - $160k</span>
+                                    </div>
+                                    <p class="card-desc mt-2">Create beautiful user interfaces with React and TypeScript. Focus on performance and accessibility.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <a asp-controller="Jobs" asp-action="Details" asp-route-id="4" class="btn btn-primary">Request Referral</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-listing-card card mb-3">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h5 class="card-title">DevOps Engineer</h5>
+                                    <p class="card-subtitle text-muted mb-2">ScaleUp</p>
+                                    <div class="job-meta small text-muted">
+                                        <span><i class="fas fa-map-marker-alt me-1"></i>Austin, TX</span>
+                                        <span class="ms-3"><i class="fas fa-dollar-sign me-1"></i>$130k - $170k</span>
+                                    </div>
+                                    <p class="card-desc mt-2">Manage CI/CD pipelines and cloud infrastructure. Experience with AWS, Kubernetes, and Terraform.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <a asp-controller="Jobs" asp-action="Details" asp-route-id="5" class="btn btn-primary">Request Referral</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <nav class="mt-4" aria-label="Job pagination">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
